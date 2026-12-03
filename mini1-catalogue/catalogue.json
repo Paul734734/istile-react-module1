@@ -1,0 +1,10 @@
+[
+  { "id": 1, "titre": "Mission terminée", "auteur": "Mongo Beti", "annee": 1957, "categorie": "Roman", "prix": 3500, "disponible": true },
+  { "id": 2, "titre": "Une vie de boy", "auteur": "Ferdinand Oyono", "annee": 1956, "categorie": "Roman", "prix": 3000, "disponible": true },
+  { "id": 3, "titre": "Les Soleils des indépendances", "auteur": "Ahmadou Kourouma", "annee": 1968, "categorie": "Roman", "prix": 4000, "disponible": false },
+  { "id": 4, "titre": "Une si longue lettre", "auteur": "Mariama Bâ", "annee": 1979, "categorie": "Roman", "prix": 3200, "disponible": true },
+  { "id": 5, "titre": "L'Aventure ambiguë", "auteur": "Cheikh Hamidou Kane", "annee": 1961, "categorie": "Roman", "prix": 3800, "disponible": true },
+  { "id": 6, "titre": "Chants d'ombre", "auteur": "Léopold Sédar Senghor", "annee": 1945, "categorie": "Poésie", "prix": 2500, "disponible": true },
+  { "id": 7, "titre": "La Tragédie du roi Christophe", "auteur": "Aimé Césaire", "annee": 1963, "categorie": "Théâtre", "prix": null, "disponible": false },
+  { "id": 8, "titre": "Things Fall Apart", "auteur": "Chinua Achebe", "annee": 1958, "categorie": "Roman", "prix": 4200, "disponible": true }
+]
